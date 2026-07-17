@@ -1,0 +1,6 @@
+{
+  "name": "Surf Runner",
+  "description": "A 3D endless runner mobile game inspired by Subway Surfers with smooth 60 FPS gameplay, missions, shop upgrades, and local achievements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

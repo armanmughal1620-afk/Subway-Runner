@@ -1,0 +1,38 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer glow or coin ring behind player -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M54,54m-28,0a28,28 0,1 1,56 0a28,28 0,1 1,-56 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,54m-23,0a23,23 0,1 1,46 0a23,23 0,1 1,-46 0" />
+
+    <!-- Stylized Surf Runner Jake running figure -->
+    <!-- Head -->
+    <path
+        android:fillColor="#151522"
+        android:pathData="M54,42m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0" />
+    <!-- Baseball cap visor -->
+    <path
+        android:fillColor="#FF9100"
+        android:pathData="M54,35 L66,35 L66,38 L54,38 Z" />
+
+    <!-- Torso and Hoodie -->
+    <path
+        android:fillColor="#151522"
+        android:pathData="M46,48 L62,48 L64,68 L44,68 Z" />
+
+    <!-- Left Leg running forward -->
+    <path
+        android:fillColor="#00B0FF"
+        android:pathData="M48,68 L40,82 L34,82 L44,68 Z" />
+
+    <!-- Right Leg running back -->
+    <path
+        android:fillColor="#00B0FF"
+        android:pathData="M58,68 L66,80 L74,78 L58,68 Z" />
+</vector>
